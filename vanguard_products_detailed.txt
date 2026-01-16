@@ -1,0 +1,1230 @@
+================================================================================
+                    VANGUARD INVESTMENT PRODUCTS - DETAILED GUIDE
+================================================================================
+
+Last Updated: January 2026
+Data Sources: Vanguard.com, Morningstar, ETFdb, FinanceCharts, Fund Fact Sheets
+Performance data includes 1-year, 3-year, 5-year, and 10-year annualized returns
+
+================================================================================
+                         TABLE OF CONTENTS
+================================================================================
+
+1. U.S. STOCK INDEX FUNDS (PASSIVE)
+2. INTERNATIONAL STOCK FUNDS (PASSIVE)
+3. BOND FUNDS (PASSIVE)
+4. SECTOR & SPECIALTY ETFs (PASSIVE)
+5. ACTIVELY MANAGED FUNDS
+6. TARGET RETIREMENT FUNDS
+7. BALANCED & ALLOCATION FUNDS
+8. MONEY MARKET FUNDS
+9. ACCOUNT TYPES SUMMARY
+
+================================================================================
+           SECTION 1: U.S. STOCK INDEX FUNDS (PASSIVE)
+================================================================================
+
+All funds in this section are PASSIVELY MANAGED (Index Funds)
+They aim to track their benchmark index, not beat it.
+
+------------------------------------------------------------------------------
+VANGUARD TOTAL STOCK MARKET INDEX FUND
+------------------------------------------------------------------------------
+Ticker (ETF):       VTI
+Ticker (Mutual):    VTSAX (Admiral) / VTSMX (Investor)
+Ticker (Inst):      VSMPX
+
+Description:        Provides broad exposure to the entire U.S. equity market,
+                    including small-, mid-, and large-cap growth and value stocks
+
+Management Style:   PASSIVE (Index Fund)
+Benchmark Index:    CRSP U.S. Total Market Index
+Index Composition:  ~3,600 securities representing nearly 100% of U.S. market
+
+Expense Ratios:
+  - VTI (ETF):      0.03%
+  - VTSAX:          0.04%
+  - VSMPX (Inst):   0.02%
+
+Minimum Investment:
+  - VTI:            None (price of 1 share)
+  - VTSAX:          $3,000
+  - VSMPX:          $5,000,000
+
+Performance (as of Dec 2025):
+  - 1-Year Return:  ~17.10%
+  - 3-Year Ann.:    ~22.25%
+  - 5-Year Ann.:    ~13.08%
+  - 10-Year Ann.:   ~12.5%
+
+Performance vs Benchmark (10yr ending 12/31/24):
+  - Fund:           $31,800 (hypothetical $10,000 investment)
+  - Benchmark:      $31,771
+  - Tracking Diff:  +$29 (slight outperformance due to securities lending)
+
+Tracking Error:     Very Low (<0.05% annually)
+                    Fund closely mirrors index performance
+
+Risk Level:         Moderate to High (equity market risk)
+
+------------------------------------------------------------------------------
+VANGUARD 500 INDEX FUND (S&P 500)
+------------------------------------------------------------------------------
+Ticker (ETF):       VOO
+Ticker (Mutual):    VFIAX (Admiral) / VFINX (Investor)
+Ticker (Inst):      VINIX
+
+Description:        Tracks the S&P 500 Index, representing 500 of the largest
+                    U.S. companies across all sectors
+
+Management Style:   PASSIVE (Index Fund)
+Benchmark Index:    S&P 500 Index
+Index Composition:  500 large-cap U.S. stocks
+
+Expense Ratios:
+  - VOO (ETF):      0.03%
+  - VFIAX:          0.04%
+  - VINIX (Inst):   0.035%
+
+Minimum Investment:
+  - VOO:            None (price of 1 share)
+  - VFIAX:          $3,000
+
+Performance (as of Dec 2025):
+  - 1-Year Return:  ~17.82%
+  - 3-Year Ann.:    ~23.16%
+  - 5-Year Ann.:    ~14.68%
+  - 10-Year Ann.:   ~13.0%
+
+Performance vs Benchmark (10yr ending 12/31/24):
+  - Fund:           $34,162 (hypothetical $10,000 investment)
+  - Benchmark:      $34,254
+  - Tracking Diff:  -$92 (slight underperformance due to expenses)
+
+Tracking Error:     Very Low (<0.03% annually)
+
+Inception Date:     VOO - September 7, 2010
+
+Risk Level:         Moderate to High
+
+------------------------------------------------------------------------------
+VANGUARD GROWTH INDEX FUND
+------------------------------------------------------------------------------
+Ticker (ETF):       VUG
+Ticker (Mutual):    VIGAX (Admiral)
+Ticker (Inst):      VIGIX
+
+Description:        Tracks large-cap U.S. growth stocks - companies expected
+                    to grow faster than the overall market
+
+Management Style:   PASSIVE (Index Fund)
+Benchmark Index:    CRSP US Large Cap Growth Index
+
+Expense Ratios:
+  - VUG (ETF):      0.04%
+  - VIGAX:          0.05%
+  - VIGIX (Inst):   0.04%
+
+Performance (as of Dec 2025):
+  - 1-Year Return:  ~19.50%
+  - 3-Year Ann.:    ~32.11%
+  - 5-Year Ann.:    ~14.69%
+  - 10-Year Ann.:   ~15.8%
+
+Style:              Large-Cap Growth
+Characteristics:    Higher P/E ratios, lower dividends, tech-heavy
+
+Risk Level:         High (more volatile than broad market)
+
+------------------------------------------------------------------------------
+VANGUARD VALUE INDEX FUND
+------------------------------------------------------------------------------
+Ticker (ETF):       VTV
+Ticker (Mutual):    VVIAX (Admiral)
+
+Description:        Tracks large-cap U.S. value stocks - companies trading
+                    at lower valuations relative to fundamentals
+
+Management Style:   PASSIVE (Index Fund)
+Benchmark Index:    CRSP US Large Cap Value Index
+
+Expense Ratios:
+  - VTV (ETF):      0.04%
+  - VVIAX:          0.05%
+
+Performance (as of Dec 2025):
+  - 1-Year Return:  ~14.80%
+  - 3-Year Ann.:    ~14.19%
+  - 5-Year Ann.:    ~13.18%
+  - 10-Year Ann.:   ~10.5%
+
+Style:              Large-Cap Value
+Characteristics:    Lower P/E ratios, higher dividends, financials/healthcare heavy
+
+Risk Level:         Moderate to High
+
+------------------------------------------------------------------------------
+VANGUARD MID-CAP INDEX FUND
+------------------------------------------------------------------------------
+Ticker (ETF):       VO
+Ticker (Mutual):    VIMAX (Admiral)
+Ticker (Inst):      VMCPX
+
+Description:        Tracks mid-sized U.S. companies
+
+Management Style:   PASSIVE (Index Fund)
+Benchmark Index:    CRSP US Mid Cap Index
+
+Expense Ratios:
+  - VO (ETF):       0.04%
+  - VIMAX:          0.05%
+  - VMCPX (Inst):   0.03%
+
+Performance (as of Dec 2025):
+  - 1-Year Return:  ~15.20%
+  - 3-Year Ann.:    ~12.32%
+  - 5-Year Ann.:    ~9.56%
+  - 10-Year Ann.:   ~10.2%
+
+Market Cap Range:   ~$10B - $70B typically
+
+Risk Level:         High
+
+------------------------------------------------------------------------------
+VANGUARD SMALL-CAP INDEX FUND
+------------------------------------------------------------------------------
+Ticker (ETF):       VB
+Ticker (Mutual):    VSMAX (Admiral)
+Ticker (Inst):      VSCPX
+
+Description:        Tracks small U.S. companies with growth potential
+
+Management Style:   PASSIVE (Index Fund)
+Benchmark Index:    CRSP US Small Cap Index
+
+Expense Ratios:
+  - VB (ETF):       0.05%
+  - VSMAX:          0.05%
+  - VSCPX (Inst):   0.03%
+
+Performance (as of Dec 2025):
+  - 1-Year Return:  ~14.50%
+  - 3-Year Ann.:    ~11.37%
+  - 5-Year Ann.:    ~8.88%
+  - 10-Year Ann.:   ~9.5%
+
+Market Cap Range:   <$10B typically
+
+Risk Level:         High (small caps more volatile)
+
+------------------------------------------------------------------------------
+VANGUARD MEGA CAP INDEX FUND
+------------------------------------------------------------------------------
+Ticker (Mutual):    VMCTX
+
+Description:        Focuses on the very largest U.S. companies
+
+Management Style:   PASSIVE (Index Fund)
+Benchmark Index:    CRSP US Mega Cap Index
+
+Expense Ratio:      0.06%
+
+Risk Level:         Moderate to High
+
+------------------------------------------------------------------------------
+VANGUARD EXTENDED MARKET INDEX FUND
+------------------------------------------------------------------------------
+Ticker (ETF):       VXF
+Ticker (Mutual):    VEXAX (Admiral)
+
+Description:        Tracks U.S. stocks NOT in the S&P 500 (mid & small caps)
+                    Complements S&P 500 fund to create total market exposure
+
+Management Style:   PASSIVE (Index Fund)
+Benchmark Index:    S&P Completion Index
+
+Expense Ratios:
+  - VXF (ETF):      0.06%
+  - VEXAX:          0.06%
+
+Use Case:           Pair with VOO/VFIAX to approximate total market
+
+Risk Level:         High
+
+
+================================================================================
+           SECTION 2: INTERNATIONAL STOCK FUNDS (PASSIVE)
+================================================================================
+
+------------------------------------------------------------------------------
+VANGUARD TOTAL INTERNATIONAL STOCK INDEX FUND
+------------------------------------------------------------------------------
+Ticker (ETF):       VXUS
+Ticker (Mutual):    VTIAX (Admiral)
+
+Description:        Comprehensive exposure to non-U.S. developed and emerging
+                    markets - over 8,500 stocks across 40+ countries
+
+Management Style:   PASSIVE (Index Fund)
+Benchmark Index:    FTSE Global All Cap ex US Index
+
+Expense Ratios:
+  - VXUS (ETF):     0.07%
+  - VTIAX:          0.12%
+
+Geographic Allocation:
+  - Developed Markets:  ~75%
+  - Emerging Markets:   ~25%
+
+Performance (as of Dec 2025):
+  - 1-Year Return:  ~32.35%
+  - 3-Year Ann.:    ~17.60%
+  - 5-Year Ann.:    ~8.20%
+  - 10-Year Ann.:   ~8.90%
+
+Performance vs S&P 500:
+  - VXUS 10-yr:     8.34% annually
+  - S&P 500 10-yr:  12.78% annually
+  (International has lagged U.S. in recent decade)
+
+Risk Metrics:
+  - Volatility:     2.57%
+  - Max Drawdown:   -35.97% (since inception)
+
+Inception Date:     January 26, 2011
+
+Risk Level:         High (currency risk, geopolitical risk)
+
+------------------------------------------------------------------------------
+VANGUARD FTSE DEVELOPED MARKETS ETF
+------------------------------------------------------------------------------
+Ticker (ETF):       VEA
+
+Description:        Exposure to developed markets outside U.S. - Europe,
+                    Japan, Australia, Canada
+
+Management Style:   PASSIVE (Index Fund)
+Benchmark Index:    FTSE Developed All Cap ex US Index
+
+Expense Ratio:      0.05%
+
+Performance (as of Dec 2025):
+  - 1-Year Return:  ~35.71%
+  - 3-Year Ann.:    ~16.50%
+  - 5-Year Ann.:    ~9.20%
+  - 10-Year Ann.:   ~9.05%
+
+Top Country Allocations:
+  - Japan:          ~20%
+  - United Kingdom: ~13%
+  - Canada:         ~9%
+  - France:         ~8%
+
+Inception Date:     July 20, 2007
+
+Risk Level:         High
+
+------------------------------------------------------------------------------
+VANGUARD FTSE EMERGING MARKETS ETF
+------------------------------------------------------------------------------
+Ticker (ETF):       VWO
+Ticker (Mutual):    VEMAX (Admiral)
+
+Description:        Exposure to emerging market economies - China, India,
+                    Brazil, Taiwan, etc.
+
+Management Style:   PASSIVE (Index Fund)
+Benchmark Index:    FTSE Emerging Markets All Cap China A Inclusion Index
+
+Expense Ratio:      0.08%
+
+Performance (as of Dec 2025):
+  - 1-Year Return:  ~26.44%
+  - 3-Year Ann.:    ~19.07%
+  - 5-Year Ann.:    ~7.45%
+  - 10-Year Ann.:   ~8.74%
+
+Risk Metrics:
+  - Volatility:     3.32% (higher than developed markets)
+  - Max Drawdown:   -67.68% (since inception)
+
+Top Country Allocations:
+  - China:          ~35%
+  - Taiwan:         ~18%
+  - India:          ~15%
+
+Inception Date:     March 4, 2005
+
+Risk Level:         Very High (political, currency, liquidity risks)
+
+------------------------------------------------------------------------------
+VANGUARD TOTAL WORLD STOCK INDEX FUND
+------------------------------------------------------------------------------
+Ticker (ETF):       VT
+Ticker (Mutual):    VTWAX (Admiral)
+
+Description:        Single fund covering entire global stock market - U.S.
+                    and international in one fund
+
+Management Style:   PASSIVE (Index Fund)
+Benchmark Index:    FTSE Global All Cap Index
+
+Expense Ratio:      0.07%
+
+Geographic Allocation:
+  - U.S.:           ~60%
+  - International:  ~40%
+
+Performance vs Benchmark (10yr ending 12/31/24):
+  - Fund:           $18,859 (hypothetical $10,000 investment)
+  - Benchmark:      $18,935
+
+Risk Level:         Moderate to High
+
+
+================================================================================
+           SECTION 3: BOND FUNDS (PASSIVE)
+================================================================================
+
+------------------------------------------------------------------------------
+VANGUARD TOTAL BOND MARKET INDEX FUND
+------------------------------------------------------------------------------
+Ticker (ETF):       BND
+Ticker (Mutual):    VBTLX (Admiral)
+
+Description:        Broad exposure to U.S. investment-grade bonds -
+                    government, corporate, and mortgage-backed securities
+
+Management Style:   PASSIVE (Index Fund)
+Benchmark Index:    Bloomberg U.S. Aggregate Float Adjusted Index
+Index Composition:  Over 13,000 securities
+
+Expense Ratios:
+  - BND (ETF):      0.03%
+  - VBTLX:          0.05%
+
+Performance (as of Dec 2025):
+  - 1-Year Return:  ~7.08%
+  - 3-Year Ann.:    ~4.29%
+  - 5-Year Ann.:    ~-0.40%
+  - 10-Year Ann.:   ~1.5%
+
+Portfolio Characteristics (as of May 2025):
+  - Average Duration:     5.8 years
+  - AAA/AA Credit:        70%+ of portfolio
+  - U.S. Treasuries:      40-50% of portfolio
+  - Yield to Maturity:    Varies with interest rates
+
+Morningstar Rating: Silver Medalist
+
+Tracking Error:     Very Low (risk-aligned approach minimizes tracking error)
+
+Note: Negative 5-year return reflects significant bond market decline in 2022 (-13.11%)
+
+Risk Level:         Low to Moderate (interest rate risk, credit risk)
+
+------------------------------------------------------------------------------
+VANGUARD SHORT-TERM BOND INDEX FUND
+------------------------------------------------------------------------------
+Ticker (ETF):       BSV
+Ticker (Mutual):    VBIRX (Admiral)
+
+Description:        Short-term investment-grade bonds (1-5 year maturities)
+
+Management Style:   PASSIVE (Index Fund)
+Benchmark Index:    Bloomberg U.S. 1-5 Year Government/Credit Float Adjusted Index
+
+Expense Ratio:      0.04%
+
+Duration:           ~2.7 years (less interest rate sensitive)
+
+Risk Level:         Low
+
+------------------------------------------------------------------------------
+VANGUARD INTERMEDIATE-TERM BOND INDEX FUND
+------------------------------------------------------------------------------
+Ticker (ETF):       BIV
+Ticker (Mutual):    VBILX (Admiral)
+
+Description:        Intermediate-term investment-grade bonds (5-10 year maturities)
+
+Management Style:   PASSIVE (Index Fund)
+Benchmark Index:    Bloomberg U.S. 5-10 Year Government/Credit Float Adjusted Index
+
+Expense Ratio:      0.04%
+
+Duration:           ~6-7 years
+
+Risk Level:         Moderate
+
+------------------------------------------------------------------------------
+VANGUARD LONG-TERM BOND INDEX FUND
+------------------------------------------------------------------------------
+Ticker (ETF):       BLV
+Ticker (Mutual):    VBLAX (Admiral)
+
+Description:        Long-term investment-grade bonds (10+ year maturities)
+
+Management Style:   PASSIVE (Index Fund)
+Benchmark Index:    Bloomberg U.S. Long Government/Credit Float Adjusted Index
+
+Expense Ratio:      0.04%
+
+Duration:           ~14+ years (very interest rate sensitive)
+
+Risk Level:         Moderate to High (due to duration risk)
+
+------------------------------------------------------------------------------
+VANGUARD TOTAL INTERNATIONAL BOND INDEX FUND
+------------------------------------------------------------------------------
+Ticker (ETF):       BNDX
+Ticker (Mutual):    VTABX (Admiral)
+
+Description:        Investment-grade bonds from developed markets outside U.S.
+                    Currency-hedged to reduce currency risk
+
+Management Style:   PASSIVE (Index Fund)
+Benchmark Index:    Bloomberg Global Aggregate ex-USD Float Adjusted RIC
+                    Capped Index (USD Hedged)
+
+Expense Ratio:      0.07%
+
+Risk Level:         Low to Moderate
+
+
+================================================================================
+           SECTION 4: SECTOR & SPECIALTY ETFs (PASSIVE)
+================================================================================
+
+------------------------------------------------------------------------------
+VANGUARD INFORMATION TECHNOLOGY ETF
+------------------------------------------------------------------------------
+Ticker:             VGT
+
+Description:        Concentrated exposure to U.S. technology sector
+
+Management Style:   PASSIVE (Index Fund)
+Benchmark Index:    MSCI US Investable Market Information Technology 25/50 Index
+
+Expense Ratio:      0.10%
+
+Performance (as of Dec 2025):
+  - 1-Year Return:      ~21.77%
+  - 3-Year Ann.:        ~33.73%
+  - 5-Year Ann.:        ~17.50%
+  - 10-Year Ann.:       ~22.85%
+  - Since Inception:    ~14.27% annually
+
+Holdings:           425+ securities
+Concentration:      Top 10 holdings = 54% of assets
+                    Top 3 holdings = 25% of assets (Apple, Microsoft, NVIDIA)
+
+Risk Level:         Very High (sector concentration risk)
+
+------------------------------------------------------------------------------
+VANGUARD HEALTH CARE ETF
+------------------------------------------------------------------------------
+Ticker:             VHT
+
+Description:        Exposure to U.S. healthcare sector - pharma, biotech,
+                    medical devices, healthcare services
+
+Management Style:   PASSIVE (Index Fund)
+Benchmark Index:    MSCI US IMI Health Care 25/50 Index
+
+Expense Ratio:      0.09%
+
+Performance:
+  - Since Inception (2004): ~9.36% annually
+  - 2024 Return:            ~2.61%
+
+Holdings:           419 securities
+Concentration:      Top 10 = 44.8% of assets
+
+Morningstar Rating: Bronze Medalist
+
+Risk Level:         High (sector concentration, regulatory risk)
+
+------------------------------------------------------------------------------
+VANGUARD REAL ESTATE ETF
+------------------------------------------------------------------------------
+Ticker:             VNQ
+
+Description:        Exposure to U.S. REITs (Real Estate Investment Trusts)
+                    and real estate companies
+
+Management Style:   PASSIVE (Index Fund)
+Benchmark Index:    MSCI US Investable Market Real Estate 25/50 Index
+
+Expense Ratio:      0.12-0.13%
+
+Performance (as of Dec 2025):
+  - 1-Year Return:      ~3.25%
+  - 3-Year Ann.:        ~5.50%
+  - 5-Year Ann.:        ~5.10%
+  - 10-Year Ann.:       ~5.95%
+  - Since Inception:    ~7.2% annually
+
+Dividend Yield:     ~3.86%
+
+Total Assets:       $34 billion
+
+Risk Level:         High (interest rate sensitive, real estate cycles)
+
+------------------------------------------------------------------------------
+VANGUARD FINANCIALS ETF
+------------------------------------------------------------------------------
+Ticker:             VFH
+
+Description:        U.S. financial sector - banks, insurance, asset managers
+
+Management Style:   PASSIVE (Index Fund)
+Benchmark Index:    MSCI US IMI Financials 25/50 Index
+
+Expense Ratio:      0.10%
+
+Risk Level:         High
+
+------------------------------------------------------------------------------
+VANGUARD ENERGY ETF
+------------------------------------------------------------------------------
+Ticker:             VDE
+
+Description:        U.S. energy sector - oil, gas, energy equipment
+
+Management Style:   PASSIVE (Index Fund)
+Benchmark Index:    MSCI US IMI Energy 25/50 Index
+
+Expense Ratio:      0.10%
+
+Risk Level:         Very High (commodity price volatility)
+
+------------------------------------------------------------------------------
+VANGUARD CONSUMER DISCRETIONARY ETF
+------------------------------------------------------------------------------
+Ticker:             VCR
+
+Description:        Consumer discretionary sector - retail, autos, entertainment
+
+Management Style:   PASSIVE (Index Fund)
+Benchmark Index:    MSCI US IMI Consumer Discretionary 25/50 Index
+
+Expense Ratio:      0.10%
+
+Risk Level:         High
+
+------------------------------------------------------------------------------
+VANGUARD CONSUMER STAPLES ETF
+------------------------------------------------------------------------------
+Ticker:             VDC
+
+Description:        Consumer staples - food, beverages, household products
+
+Management Style:   PASSIVE (Index Fund)
+Benchmark Index:    MSCI US IMI Consumer Staples 25/50 Index
+
+Expense Ratio:      0.10%
+
+Risk Level:         Moderate (defensive sector)
+
+------------------------------------------------------------------------------
+VANGUARD UTILITIES ETF
+------------------------------------------------------------------------------
+Ticker:             VPU
+
+Description:        U.S. utilities sector - electric, gas, water utilities
+
+Management Style:   PASSIVE (Index Fund)
+Benchmark Index:    MSCI US IMI Utilities 25/50 Index
+
+Expense Ratio:      0.10%
+
+Risk Level:         Moderate (defensive, but interest rate sensitive)
+
+------------------------------------------------------------------------------
+VANGUARD INDUSTRIALS ETF
+------------------------------------------------------------------------------
+Ticker:             VIS
+
+Description:        U.S. industrial sector - aerospace, machinery, transportation
+
+Management Style:   PASSIVE (Index Fund)
+Benchmark Index:    MSCI US IMI Industrials 25/50 Index
+
+Expense Ratio:      0.10%
+
+Risk Level:         High
+
+------------------------------------------------------------------------------
+VANGUARD MATERIALS ETF
+------------------------------------------------------------------------------
+Ticker:             VAW
+
+Description:        U.S. materials sector - chemicals, metals, packaging
+
+Management Style:   PASSIVE (Index Fund)
+Benchmark Index:    MSCI US IMI Materials 25/50 Index
+
+Expense Ratio:      0.10%
+
+Risk Level:         High (cyclical)
+
+------------------------------------------------------------------------------
+VANGUARD DIVIDEND APPRECIATION ETF
+------------------------------------------------------------------------------
+Ticker:             VIG
+
+Description:        U.S. companies with history of increasing dividends
+
+Management Style:   PASSIVE (Index Fund)
+Benchmark Index:    S&P U.S. Dividend Growers Index
+
+Expense Ratio:      0.06%
+
+Criteria:           Companies with 10+ years of consecutive dividend increases
+
+Risk Level:         Moderate
+
+------------------------------------------------------------------------------
+VANGUARD HIGH DIVIDEND YIELD ETF
+------------------------------------------------------------------------------
+Ticker:             VYM
+
+Description:        High-yielding U.S. dividend stocks
+
+Management Style:   PASSIVE (Index Fund)
+Benchmark Index:    FTSE High Dividend Yield Index
+
+Expense Ratio:      0.06%
+
+Risk Level:         Moderate
+
+
+================================================================================
+           SECTION 5: ACTIVELY MANAGED FUNDS
+================================================================================
+
+These funds have portfolio managers who actively select securities
+attempting to OUTPERFORM their benchmark index.
+
+------------------------------------------------------------------------------
+VANGUARD WELLINGTON FUND
+------------------------------------------------------------------------------
+Ticker:             VWELX (Investor) / VWENX (Admiral)
+
+Description:        Oldest balanced mutual fund in U.S. (since 1929)
+                    Seeks long-term capital appreciation and moderate income
+
+Management Style:   ACTIVE
+Manager:            Wellington Management Company
+
+Asset Allocation:
+  - Stocks:         ~66%
+  - Bonds:          ~34%
+
+Expense Ratio:      0.22% (Admiral)
+
+Performance:
+  - Long track record of competitive risk-adjusted returns
+  - Stock portion tilted toward value stocks
+  - Bond portion has more credit risk than index alternatives
+
+Comparison vs Balanced Index:
+  - Higher stock allocation (66% vs 60%)
+  - Value tilt in equities
+  - More credit risk in bonds
+
+Minimum Investment: $3,000 (Admiral: $50,000)
+
+Morningstar Category: Allocation--50% to 70% Equity
+
+Risk Level:         Moderate
+
+------------------------------------------------------------------------------
+VANGUARD WELLESLEY INCOME FUND
+------------------------------------------------------------------------------
+Ticker:             VWINX (Investor) / VWIAX (Admiral)
+
+Description:        Conservative allocation fund seeking current income
+                    and moderate long-term capital appreciation
+
+Management Style:   ACTIVE
+Manager:            Wellington Management Company
+
+Asset Allocation:
+  - Bonds:          ~60-65%
+  - Stocks:         ~35-40%
+
+Expense Ratio:      0.16% (Admiral)
+
+Best For:           Conservative investors, retirees seeking income
+
+Risk Level:         Low to Moderate
+
+------------------------------------------------------------------------------
+VANGUARD PRIMECAP FUND
+------------------------------------------------------------------------------
+Ticker:             VPMCX
+
+Description:        Large-cap growth fund with long-term focus
+                    Known for patient, contrarian approach
+
+Management Style:   ACTIVE
+Manager:            PRIMECAP Management Company
+
+Benchmark:          S&P 500 Index (for comparison)
+
+Expense Ratio:      0.38%
+
+Performance vs Benchmark:
+  - 15-Year:        Beat VFIAX (S&P 500) by ~20 basis points annually
+  - Excels in down markets (beat S&P 500 in 2022, 2018)
+  - May lag in strong bull markets
+
+Morningstar Rating: Gold Medalist
+
+Investment Style:   Growth-oriented, long holding periods, contrarian
+
+Risk Level:         High
+
+------------------------------------------------------------------------------
+VANGUARD DIVIDEND GROWTH FUND
+------------------------------------------------------------------------------
+Ticker:             VDIGX
+
+Description:        Focuses on companies expected to grow dividends over time
+
+Management Style:   ACTIVE
+Manager:            Wellington Management Company
+
+Benchmark:          S&P 500 (for comparison)
+
+Expense Ratio:      0.26%
+
+Performance:
+  - 10-Year Ann.:   ~9.0%
+  - Beat S&P 500 by ~1.6 percentage points per year
+  - Lower volatility than S&P 500
+
+Investment Style:   Quality dividend growth stocks
+
+Risk Level:         Moderate
+
+------------------------------------------------------------------------------
+VANGUARD WINDSOR II FUND
+------------------------------------------------------------------------------
+Ticker:             VWNFX (Investor) / VWNAX (Admiral)
+
+Description:        Large-cap value fund using multi-manager approach
+
+Management Style:   ACTIVE (Multi-Manager)
+Managers:           Multiple sub-advisors
+
+Expense Ratio:      0.26% (Admiral)
+
+Investment Style:   Value-oriented, contrarian
+
+Note:               Some analysts note performance has been inconsistent
+                    after Vanguard added multiple managers
+
+Risk Level:         Moderate to High
+
+------------------------------------------------------------------------------
+VANGUARD U.S. VALUE ETF
+------------------------------------------------------------------------------
+Ticker:             VUSV
+
+Description:        High-conviction, contrarian value strategy
+
+Management Style:   ACTIVE
+Manager:            Wellington Management (David Palmer)
+
+Expense Ratio:      0.12%
+
+Investment Style:   Deep value, companies with depressed valuations
+
+Note:               New actively managed ETF from Vanguard-Wellington
+                    partnership
+
+Risk Level:         High
+
+------------------------------------------------------------------------------
+VANGUARD HEALTH CARE FUND
+------------------------------------------------------------------------------
+Ticker:             VGHCX
+
+Description:        Actively managed healthcare sector fund
+
+Management Style:   ACTIVE
+Manager:            Wellington Management
+
+Expense Ratio:      0.28%
+
+Risk Level:         High (sector concentration)
+
+
+================================================================================
+           SECTION 6: TARGET RETIREMENT FUNDS
+================================================================================
+
+All Target Retirement Funds are PASSIVE funds-of-funds.
+They automatically adjust allocation based on target retirement year.
+
+Glide Path: Starts aggressive (90% stocks), becomes conservative over time
+            At retirement: ~50% stocks / 50% bonds
+            Post-retirement: Continues becoming more conservative
+
+Expense Ratio:      ~0.08% for all Target Retirement Funds
+
+Underlying Holdings (4 Vanguard Index Funds):
+  - Total Stock Market Index
+  - Total International Stock Index
+  - Total Bond Market II Index
+  - Total International Bond II Index
+
+------------------------------------------------------------------------------
+VANGUARD TARGET RETIREMENT 2070 FUND
+------------------------------------------------------------------------------
+Ticker:             VSVNX
+Target Year:        2070 (45 years out)
+Current Allocation: ~90% stocks / 10% bonds
+Best For:           Investors in their 20s
+
+------------------------------------------------------------------------------
+VANGUARD TARGET RETIREMENT 2065 FUND
+------------------------------------------------------------------------------
+Ticker:             VLXVX
+Target Year:        2065 (40 years out)
+Current Allocation: ~90% stocks / 10% bonds
+Best For:           Investors in their mid-20s
+
+------------------------------------------------------------------------------
+VANGUARD TARGET RETIREMENT 2060 FUND
+------------------------------------------------------------------------------
+Ticker:             VTTSX
+Target Year:        2060 (35 years out)
+Current Allocation: ~90% stocks / 10% bonds
+Best For:           Investors in their late 20s/early 30s
+
+------------------------------------------------------------------------------
+VANGUARD TARGET RETIREMENT 2055 FUND
+------------------------------------------------------------------------------
+Ticker:             VFFVX
+Target Year:        2055 (30 years out)
+Current Allocation: ~90% stocks / 10% bonds
+Best For:           Investors in their early 30s
+
+------------------------------------------------------------------------------
+VANGUARD TARGET RETIREMENT 2050 FUND
+------------------------------------------------------------------------------
+Ticker:             VFIFX
+Target Year:        2050 (25 years out)
+Current Allocation: ~88% stocks / 12% bonds
+Best For:           Investors in their mid-30s
+
+------------------------------------------------------------------------------
+VANGUARD TARGET RETIREMENT 2045 FUND
+------------------------------------------------------------------------------
+Ticker:             VTIVX
+Target Year:        2045 (20 years out)
+Current Allocation: ~85% stocks / 15% bonds
+Best For:           Investors in their late 30s/early 40s
+
+------------------------------------------------------------------------------
+VANGUARD TARGET RETIREMENT 2040 FUND
+------------------------------------------------------------------------------
+Ticker:             VFORX
+Target Year:        2040 (15 years out)
+Current Allocation: ~80% stocks / 20% bonds
+Best For:           Investors in their early 40s
+
+------------------------------------------------------------------------------
+VANGUARD TARGET RETIREMENT 2035 FUND
+------------------------------------------------------------------------------
+Ticker:             VTTHX
+Target Year:        2035 (10 years out)
+Current Allocation: ~73% stocks / 27% bonds
+Best For:           Investors in their late 40s
+
+------------------------------------------------------------------------------
+VANGUARD TARGET RETIREMENT 2030 FUND
+------------------------------------------------------------------------------
+Ticker:             VTHRX
+Target Year:        2030 (5 years out)
+Current Allocation: ~65% stocks / 35% bonds
+Best For:           Investors in their early 50s
+
+------------------------------------------------------------------------------
+VANGUARD TARGET RETIREMENT 2025 FUND
+------------------------------------------------------------------------------
+Ticker:             VTTVX
+Target Year:        2025 (at or near retirement)
+Current Allocation: ~55% stocks / 45% bonds
+Best For:           Investors retiring soon
+
+------------------------------------------------------------------------------
+VANGUARD TARGET RETIREMENT INCOME FUND
+------------------------------------------------------------------------------
+Ticker:             VTINX
+Target Year:        Already retired
+Current Allocation: ~30% stocks / 70% bonds
+Best For:           Retirees seeking stable income
+
+
+================================================================================
+           SECTION 7: BALANCED & ALLOCATION FUNDS
+================================================================================
+
+------------------------------------------------------------------------------
+VANGUARD BALANCED INDEX FUND
+------------------------------------------------------------------------------
+Ticker:             VBIAX (Admiral)
+
+Description:        Simple 60/40 stock/bond allocation using index funds
+
+Management Style:   PASSIVE (Index Fund)
+Benchmark:          60% Total Stock / 40% Total Bond benchmark
+
+Asset Allocation:
+  - Stocks:         60%
+  - Bonds:          40%
+
+Expense Ratio:      0.07%
+
+Risk Level:         Moderate
+
+------------------------------------------------------------------------------
+VANGUARD LIFESTRATEGY GROWTH FUND
+------------------------------------------------------------------------------
+Ticker:             VASGX
+
+Description:        Aggressive allocation for long-term growth
+
+Management Style:   PASSIVE (Fund of Funds)
+
+Asset Allocation:
+  - Stocks:         80%
+  - Bonds:          20%
+
+Expense Ratio:      0.11%
+
+Risk Level:         Moderate to High
+
+------------------------------------------------------------------------------
+VANGUARD LIFESTRATEGY MODERATE GROWTH FUND
+------------------------------------------------------------------------------
+Ticker:             VSMGX
+
+Description:        Balanced allocation
+
+Management Style:   PASSIVE (Fund of Funds)
+
+Asset Allocation:
+  - Stocks:         60%
+  - Bonds:          40%
+
+Expense Ratio:      0.11%
+
+Risk Level:         Moderate
+
+------------------------------------------------------------------------------
+VANGUARD LIFESTRATEGY CONSERVATIVE GROWTH FUND
+------------------------------------------------------------------------------
+Ticker:             VSCGX
+
+Description:        Conservative allocation emphasizing capital preservation
+
+Management Style:   PASSIVE (Fund of Funds)
+
+Asset Allocation:
+  - Stocks:         40%
+  - Bonds:          60%
+
+Expense Ratio:      0.11%
+
+Risk Level:         Low to Moderate
+
+------------------------------------------------------------------------------
+VANGUARD LIFESTRATEGY INCOME FUND
+------------------------------------------------------------------------------
+Ticker:             VASIX
+
+Description:        Very conservative allocation for income
+
+Management Style:   PASSIVE (Fund of Funds)
+
+Asset Allocation:
+  - Stocks:         20%
+  - Bonds:          80%
+
+Expense Ratio:      0.11%
+
+Risk Level:         Low
+
+
+================================================================================
+           SECTION 8: MONEY MARKET FUNDS
+================================================================================
+
+------------------------------------------------------------------------------
+VANGUARD FEDERAL MONEY MARKET FUND
+------------------------------------------------------------------------------
+Ticker:             VMFXX
+
+Description:        Invests in U.S. government securities and repos
+
+Management Style:   ACTIVE (money market management)
+
+Expense Ratio:      0.11%
+
+Risk Level:         Very Low
+
+------------------------------------------------------------------------------
+VANGUARD TREASURY MONEY MARKET FUND
+------------------------------------------------------------------------------
+Ticker:             VUSXX
+
+Description:        100% U.S. Treasury securities
+
+Management Style:   ACTIVE
+
+Expense Ratio:      0.09%
+
+Risk Level:         Very Low (backed by U.S. government)
+
+------------------------------------------------------------------------------
+VANGUARD MUNICIPAL MONEY MARKET FUND
+------------------------------------------------------------------------------
+Ticker:             VMSXX
+
+Description:        Tax-exempt money market fund
+
+Management Style:   ACTIVE
+
+Expense Ratio:      0.15%
+
+Tax Advantage:      Federal tax-exempt income
+
+Risk Level:         Very Low
+
+
+================================================================================
+           SECTION 9: ACCOUNT TYPES SUMMARY
+================================================================================
+
+RETIREMENT ACCOUNTS:
+  - Traditional IRA:    Tax-deferred growth, potential tax deduction
+  - Roth IRA:           Tax-free growth and withdrawals
+  - SEP-IRA:            Self-employed, up to $69,000/year
+  - Solo 401(k):        Self-employed, up to $76,500/year (50+)
+  - 403(b):             Nonprofits and education
+
+TAXABLE ACCOUNTS:
+  - Brokerage:          Flexible, no contribution limits
+  - Joint Account:      Shared ownership
+
+EDUCATION:
+  - 529 Plan:           Tax-free for qualified education expenses
+  - UGMA/UTMA:          Custodial accounts for minors
+
+ADVISORY SERVICES:
+  - Digital Advisor:    0.20% fee, $3,000 minimum
+  - Personal Advisor:   0.30% fee, $50,000 minimum
+  - Wealth Management:  Custom fee, $5,000,000 minimum
+
+
+================================================================================
+                    TRACKING ERROR EXPLAINED
+================================================================================
+
+What is Tracking Error?
+-----------------------
+Tracking error measures how closely a passive fund follows its benchmark
+index. Lower tracking error = fund more closely mirrors index performance.
+
+Vanguard's Approach:
+- Uses "full replication" when possible (holds all index securities)
+- Uses "sampling" for large indexes (holds representative securities)
+- Risk-aligned portfolios minimize tracking error
+
+Typical Tracking Errors (Annualized):
+- U.S. Stock Index Funds:      0.01% - 0.05%
+- International Stock Funds:   0.05% - 0.15%
+- Bond Index Funds:            0.05% - 0.20%
+
+Factors Affecting Tracking Error:
+1. Expense ratio (higher expenses = larger tracking difference)
+2. Transaction costs
+3. Cash drag (uninvested cash)
+4. Sampling vs full replication
+5. Securities lending income (can offset expenses)
+
+
+================================================================================
+           PERFORMANCE VS BENCHMARK: ACTIVE FUNDS SUMMARY
+================================================================================
+
+Wellington Management Funds (10-year ending Sep 2025):
+- 11 of 12 solo-managed funds outperformed peer group averages
+- 16 of 19 co-managed funds outperformed peer group averages
+
+PRIMECAP Fund:
+- Beat S&P 500 by ~20 basis points over 15 years
+- Excels in down markets
+- Morningstar Gold rating
+
+Dividend Growth Fund:
+- Beat S&P 500 by ~1.6% per year over 10 years
+- Lower volatility than benchmark
+
+Overall Vanguard Fund Performance:
+- 276 of 326 Vanguard funds outperformed peers over 10 years
+- 6 of 6 money market funds outperformed
+- 71 of 104 bond funds outperformed
+- 21 of 23 balanced funds outperformed
+- 178 of 193 stock funds outperformed
+
+
+================================================================================
+                         EXPENSE RATIO COMPARISON
+================================================================================
+
+Vanguard Average vs Industry Average:
+
+Category                    Vanguard    Industry    Savings
+----------------------------------------------------------------
+ETFs                        0.05%       0.22%       77% lower
+Index Mutual Funds          0.05%       0.40%       88% lower
+Active Mutual Funds         0.25%       0.65%       62% lower
+
+Note: Industry averages exclude Vanguard. Asset-weighted averages.
+
+
+================================================================================
+                              DISCLAIMER
+================================================================================
+
+This document is for informational purposes only and should not be considered
+investment advice. All data is approximate and subject to change.
+
+Key Risks:
+- All investments are subject to risk, including possible loss of principal
+- Past performance does not guarantee future results
+- International investments involve currency and political risks
+- Bond funds are subject to interest rate risk
+- Sector funds are subject to concentration risk
+
+For current information:
+- Visit: investor.vanguard.com
+- Call: 1-800-662-7447
+- Read fund prospectuses before investing
+
+Data Sources:
+- Vanguard.com fund fact sheets
+- Morningstar fund data
+- ETFdb.com
+- Fund prospectuses and annual reports
+
+================================================================================
+                            END OF DOCUMENT
+================================================================================

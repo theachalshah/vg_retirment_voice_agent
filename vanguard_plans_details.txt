@@ -1,0 +1,383 @@
+================================================================================
+                         VANGUARD PLANS & PRODUCTS GUIDE
+================================================================================
+
+Last Updated: January 2025
+
+================================================================================
+                              INVESTMENT ACCOUNTS
+================================================================================
+
+------------------------------------------------------------------------------
+BROKERAGE ACCOUNT
+------------------------------------------------------------------------------
+Description:    Flexible general investing account for short and long-term goals
+Use Cases:      Home purchase, wedding, emergency fund, general wealth building
+Holdings:       Mutual funds, ETFs, stocks, bonds, CDs
+Features:
+  - No account opening fees
+  - Commission-free trading on Vanguard funds
+  - Access to thousands of investments
+  - No contribution limits
+  - Taxable account (capital gains taxes apply)
+
+------------------------------------------------------------------------------
+ORGANIZATION/BUSINESS ACCOUNT
+------------------------------------------------------------------------------
+Description:    Investment accounts designed for business financial objectives
+Use Cases:      Corporate cash management, business reserves, company investments
+Features:
+  - Trading and investment features for businesses
+  - Flexible account management
+  - Access to full range of Vanguard products
+
+================================================================================
+                             RETIREMENT ACCOUNTS
+================================================================================
+
+------------------------------------------------------------------------------
+TRADITIONAL IRA (Individual Retirement Account)
+------------------------------------------------------------------------------
+Description:    Tax-advantaged retirement savings account
+Tax Treatment:  Contributions may be tax-deductible; tax-deferred growth
+Contribution Limits (2025):
+  - Under 50: $7,000/year
+  - 50 and older: $8,000/year (includes $1,000 catch-up)
+Withdrawal Rules:
+  - Withdrawals taxed as ordinary income
+  - 10% penalty for withdrawals before age 59½ (with exceptions)
+  - Required Minimum Distributions (RMDs) starting at age 73
+Best For:       Those who expect to be in a lower tax bracket in retirement
+
+------------------------------------------------------------------------------
+ROTH IRA
+------------------------------------------------------------------------------
+Description:    Retirement account funded with after-tax dollars
+Tax Treatment:  No tax deduction on contributions; tax-free withdrawals in retirement
+Contribution Limits (2025):
+  - Under 50: $7,000/year
+  - 50 and older: $8,000/year (includes $1,000 catch-up)
+Income Limits:  Phase-out applies for higher earners
+Withdrawal Rules:
+  - Contributions can be withdrawn anytime without penalty
+  - Earnings tax-free after age 59½ (if account open 5+ years)
+  - No Required Minimum Distributions during owner's lifetime
+Best For:       Those who expect to be in same or higher tax bracket in retirement
+
+------------------------------------------------------------------------------
+SPOUSAL IRA
+------------------------------------------------------------------------------
+Description:    IRA where working spouse contributes on behalf of non-working spouse
+Tax Treatment:  Same as Traditional or Roth IRA (depending on type chosen)
+Eligibility:    Married couples filing jointly; one spouse has little/no earned income
+Contribution Limits: Same as Traditional/Roth IRA limits
+Best For:       Couples where one spouse doesn't work or has minimal income
+
+------------------------------------------------------------------------------
+SEP-IRA (Simplified Employee Pension)
+------------------------------------------------------------------------------
+Description:    Retirement plan for self-employed individuals and small business owners
+Tax Treatment:  Tax-deductible contributions; tax-deferred growth
+Contribution Limits (2025):
+  - Up to 25% of compensation
+  - Maximum: $69,000/year
+Features:
+  - Easy to set up and maintain
+  - Low administrative costs
+  - Flexible annual contributions
+  - Only employer contributes (not employees)
+Best For:       Self-employed individuals, freelancers, small business owners
+
+------------------------------------------------------------------------------
+INDIVIDUAL 401(k) / SOLO 401(k)
+------------------------------------------------------------------------------
+Description:    Retirement plan for self-employed with no employees (except spouse)
+Tax Treatment:  Traditional (tax-deferred) or Roth (after-tax) options
+Contribution Limits (2025):
+  - Employee contribution: $23,000 (under 50) / $30,500 (50+)
+  - Employer contribution: Up to 25% of compensation
+  - Total maximum: $69,000 (under 50) / $76,500 (50+)
+Features:
+  - Higher contribution limits than SEP-IRA
+  - Loan provisions available
+  - Roth option for tax-free growth
+Best For:       Self-employed individuals wanting maximum retirement savings
+
+------------------------------------------------------------------------------
+403(b) SERVICES (For Employers)
+------------------------------------------------------------------------------
+Description:    Retirement plan for nonprofit organizations and educational institutions
+Tax Treatment:  Traditional (tax-deferred) or Roth options
+Features:
+  - Simplified plan administration through Vanguard
+  - Low-cost investment options
+  - Employee salary deferral contributions
+  - Employer matching possible
+Best For:       Schools, hospitals, nonprofits, religious organizations
+
+================================================================================
+                             EDUCATION ACCOUNTS
+================================================================================
+
+------------------------------------------------------------------------------
+529 COLLEGE SAVINGS PLAN
+------------------------------------------------------------------------------
+Description:    Tax-advantaged education savings account
+Tax Treatment:  After-tax contributions; tax-free withdrawals for qualified expenses
+Qualified Expenses:
+  - College tuition, fees, room & board
+  - Trade school and vocational school
+  - K-12 tuition (up to $10,000/year)
+  - Student loan repayment (up to $10,000 lifetime)
+  - Books, supplies, computers
+Features:
+  - No income limits for contributors
+  - High contribution limits (varies by state)
+  - Anyone can contribute (parents, grandparents, friends)
+  - Beneficiary can be changed to another family member
+  - No age limits for beneficiaries
+Best For:       Parents, grandparents saving for education expenses
+
+------------------------------------------------------------------------------
+UGMA/UTMA CUSTODIAL ACCOUNTS
+------------------------------------------------------------------------------
+Description:    Accounts to gift money to minors without education restrictions
+UGMA:           Uniform Gifts to Minors Act
+UTMA:           Uniform Transfers to Minors Act (allows more asset types)
+Tax Treatment:
+  - First $1,250 of unearned income: tax-free
+  - Next $1,250: taxed at child's rate
+  - Above $2,500: taxed at parent's rate (kiddie tax)
+Features:
+  - No contribution limits
+  - Funds can be used for any purpose benefiting the minor
+  - Assets transfer to child at age of majority (18-21, varies by state)
+  - Irrevocable gift (cannot be taken back)
+Best For:       Gifting to minors for any purpose, not just education
+
+================================================================================
+                          SAVINGS & CASH MANAGEMENT
+================================================================================
+
+------------------------------------------------------------------------------
+CASH PLUS ACCOUNT
+------------------------------------------------------------------------------
+Description:    Alternative to traditional savings with competitive yield
+Current Offer:  0.25% additional yield boost through April 30, 2026
+Features:
+  - Competitive interest rates
+  - Easy access to funds
+  - FDIC insurance through program banks
+  - No minimum balance requirements
+Best For:       Short-term savings, emergency funds, cash reserves
+
+================================================================================
+                             CUSTODIAL ACCOUNTS
+================================================================================
+
+------------------------------------------------------------------------------
+TRUST ACCOUNTS
+------------------------------------------------------------------------------
+Description:    Accounts to hold and manage assets on behalf of someone else
+Types:
+  - Revocable Living Trusts
+  - Irrevocable Trusts
+  - Testamentary Trusts
+Features:
+  - Professional management of assets
+  - Control over distribution of funds
+  - May provide estate planning benefits
+  - Avoid probate in many cases
+Best For:       Estate planning, protecting assets for beneficiaries
+
+================================================================================
+                            INVESTMENT PRODUCTS
+================================================================================
+
+------------------------------------------------------------------------------
+MUTUAL FUNDS
+------------------------------------------------------------------------------
+Description:    Pooled investment vehicles managed by professionals
+Types Available:
+  - Index Funds (track market benchmarks)
+  - Actively Managed Funds
+  - Target Retirement Funds
+  - Bond Funds
+  - Money Market Funds
+Minimum Investment: $3,000 for most funds (some as low as $1,000)
+Expense Ratios:     0.04% to 0.62% (among lowest in industry)
+Features:
+  - Professional management
+  - Instant diversification
+  - Automatic dividend reinvestment
+  - Dollar-cost averaging friendly
+
+------------------------------------------------------------------------------
+ETFs (Exchange-Traded Funds)
+------------------------------------------------------------------------------
+Description:    Funds that trade on exchanges like stocks
+Minimum Investment: As low as $1 (price of one share)
+Trading:            Throughout business day on NYSE, Nasdaq
+Expense Ratios:     Generally 0.03% to 0.20%
+Features:
+  - More tax-efficient than mutual funds
+  - Intraday trading flexibility
+  - No minimum investment requirement
+  - Commission-free at Vanguard
+Popular Vanguard ETFs:
+  - VTI (Total Stock Market)
+  - VOO (S&P 500)
+  - VXUS (International Stock)
+  - BND (Total Bond Market)
+  - VGT (Information Technology)
+
+------------------------------------------------------------------------------
+STOCKS
+------------------------------------------------------------------------------
+Description:    Individual company shares
+Trading:        Market price per share
+Features:
+  - Direct ownership in companies
+  - Potential for dividends
+  - Voting rights
+  - Commission-free online trades at Vanguard
+
+------------------------------------------------------------------------------
+BONDS
+------------------------------------------------------------------------------
+Description:    Fixed-income securities
+Types:
+  - Treasury Bonds (government)
+  - Corporate Bonds
+  - Municipal Bonds (tax-advantaged)
+Features:
+  - Regular income through interest payments
+  - Lower risk than stocks
+  - Portfolio diversification
+  - Principal returned at maturity
+
+------------------------------------------------------------------------------
+CDs (Certificates of Deposit)
+------------------------------------------------------------------------------
+Description:    Time-deposit savings instruments
+Features:
+  - FDIC insured (up to $250,000)
+  - Principal preservation
+  - Fixed interest rate for term
+  - Lower volatility than other investments
+Terms Available: Various (3 months to 5 years typically)
+
+------------------------------------------------------------------------------
+MONEY MARKET FUNDS
+------------------------------------------------------------------------------
+Description:    Low-risk funds investing in short-term debt securities
+Features:
+  - Stable $1.00 share price (goal)
+  - Easy access to funds
+  - Higher yields than traditional savings
+  - Low risk
+Best For:       Emergency funds, short-term cash needs
+
+================================================================================
+                           SPECIALIZED PRODUCTS
+================================================================================
+
+------------------------------------------------------------------------------
+TARGET RETIREMENT FUNDS
+------------------------------------------------------------------------------
+Description:    All-in-one funds that automatically adjust based on retirement date
+How It Works:   Starts aggressive (more stocks), becomes conservative (more bonds)
+Examples:
+  - Vanguard Target Retirement 2025 (VTTVX)
+  - Vanguard Target Retirement 2030 (VTHRX)
+  - Vanguard Target Retirement 2040 (VFORX)
+  - Vanguard Target Retirement 2050 (VFIFX)
+  - Vanguard Target Retirement 2060 (VTTSX)
+Expense Ratio:  Approximately 0.08%
+Best For:       "Set it and forget it" retirement investing
+
+------------------------------------------------------------------------------
+ESG FUNDS (Environmental, Social, Governance)
+------------------------------------------------------------------------------
+Description:    Socially responsible investment options
+Focus Areas:
+  - Environmental sustainability
+  - Social responsibility
+  - Corporate governance
+Features:
+  - Screen out certain industries
+  - Focus on sustainable companies
+  - Competitive returns with values alignment
+
+================================================================================
+                          ADVISORY SERVICES
+================================================================================
+
+------------------------------------------------------------------------------
+VANGUARD DIGITAL ADVISOR
+------------------------------------------------------------------------------
+Description:    Automated investment management (robo-advisor)
+Minimum:        $3,000
+Fee:            Approximately 0.20% annually
+Features:
+  - Automated portfolio management
+  - Tax-loss harvesting
+  - Automatic rebalancing
+  - Goal tracking
+
+------------------------------------------------------------------------------
+VANGUARD PERSONAL ADVISOR
+------------------------------------------------------------------------------
+Description:    Hybrid human + digital financial advice
+Minimum:        $50,000
+Fee:            Approximately 0.30% annually
+Features:
+  - Access to human financial advisors
+  - Comprehensive financial planning
+  - Retirement income strategies
+  - Tax planning guidance
+
+------------------------------------------------------------------------------
+VANGUARD WEALTH MANAGEMENT
+------------------------------------------------------------------------------
+Description:    Full-service wealth management for high-net-worth clients
+Minimum:        $5,000,000
+Features:
+  - Dedicated advisor team
+  - Estate planning
+  - Tax optimization
+  - Charitable giving strategies
+  - Family wealth planning
+
+================================================================================
+                              KEY BENEFITS
+================================================================================
+
+Why Choose Vanguard:
+  - Owned by fund shareholders (no outside owners)
+  - Among the lowest costs in the industry
+  - No account opening fees
+  - Commission-free trading on Vanguard funds
+  - Strong track record: 276 of 326 funds outperformed peers (10-year period)
+  - Ranked "Most Trusted" by J.D. Power (4 of 5 years)
+  - Pioneer of index fund investing
+
+================================================================================
+                            CONTACT INFORMATION
+================================================================================
+
+Website:        https://investor.vanguard.com
+Phone:          1-800-662-7447
+Hours:          Monday-Friday, 8 a.m. to 8 p.m., Eastern time
+
+================================================================================
+                               DISCLAIMER
+================================================================================
+
+This document is for informational purposes only and should not be considered
+investment advice. Investment products are subject to market risk, including
+the possible loss of principal. Past performance does not guarantee future
+results. Please consult with a qualified financial advisor before making
+investment decisions. Visit vanguard.com for the most current information.
+
+================================================================================

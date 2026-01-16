@@ -1,0 +1,478 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sarah - Vanguard Voice Advisor</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+
+        body {
+            font-family: 'Segoe UI', system-ui, sans-serif;
+            background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            color: #fff;
+        }
+
+        .header {
+            background: linear-gradient(90deg, #c41230 0%, #8b0d21 100%);
+            width: 100%;
+            padding: 20px;
+            text-align: center;
+        }
+
+        .container {
+            max-width: 500px;
+            width: 100%;
+            padding: 30px 20px;
+            text-align: center;
+        }
+
+        .avatar {
+            width: 150px;
+            height: 150px;
+            background: linear-gradient(135deg, #c41230, #ff6b6b);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 30px auto;
+            font-size: 4rem;
+            box-shadow: 0 10px 40px rgba(196, 18, 48, 0.4);
+            transition: all 0.3s;
+        }
+
+        .avatar.speaking {
+            animation: pulse 0.5s infinite alternate;
+            box-shadow: 0 0 60px rgba(196, 18, 48, 0.8);
+        }
+
+        .avatar.listening {
+            background: linear-gradient(135deg, #22c55e, #4ade80);
+            animation: listen-pulse 1s infinite;
+        }
+
+        .avatar.thinking {
+            background: linear-gradient(135deg, #f59e0b, #fbbf24);
+            animation: think-pulse 0.5s infinite alternate;
+        }
+
+        @keyframes pulse {
+            from { transform: scale(1); }
+            to { transform: scale(1.05); }
+        }
+
+        @keyframes listen-pulse {
+            0%, 100% { box-shadow: 0 0 0 0 rgba(74, 222, 128, 0.7); }
+            50% { box-shadow: 0 0 0 30px rgba(74, 222, 128, 0); }
+        }
+
+        @keyframes think-pulse {
+            from { transform: scale(1); opacity: 0.8; }
+            to { transform: scale(1.02); opacity: 1; }
+        }
+
+        .status {
+            font-size: 1.3rem;
+            margin: 20px 0;
+            min-height: 30px;
+        }
+
+        .btn {
+            padding: 18px 50px;
+            font-size: 1.2rem;
+            border: none;
+            border-radius: 50px;
+            cursor: pointer;
+            margin: 10px;
+            font-weight: 600;
+            transition: all 0.3s;
+        }
+
+        .btn-start {
+            background: linear-gradient(90deg, #22c55e, #4ade80);
+            color: white;
+        }
+
+        .btn-stop {
+            background: linear-gradient(90deg, #ef4444, #dc2626);
+            color: white;
+        }
+
+        .btn:hover { transform: scale(1.05); }
+        .btn:disabled { opacity: 0.5; cursor: not-allowed; transform: none; }
+
+        .transcript {
+            background: rgba(255,255,255,0.1);
+            border-radius: 15px;
+            padding: 20px;
+            margin: 20px 0;
+            max-height: 300px;
+            overflow-y: auto;
+            text-align: left;
+        }
+
+        .transcript p {
+            margin: 10px 0;
+            padding: 10px 15px;
+            border-radius: 10px;
+        }
+
+        .transcript .sarah {
+            background: rgba(196, 18, 48, 0.3);
+        }
+
+        .transcript .user {
+            background: rgba(74, 222, 128, 0.3);
+            text-align: right;
+        }
+
+        .transcript .system {
+            background: rgba(245, 158, 11, 0.3);
+            text-align: center;
+            font-style: italic;
+        }
+
+        .hidden { display: none; }
+
+        .footer {
+            margin-top: auto;
+            padding: 20px;
+            color: #666;
+            font-size: 0.85rem;
+        }
+
+        .email-sent {
+            background: rgba(34, 197, 94, 0.2);
+            border: 1px solid #22c55e;
+            padding: 15px;
+            border-radius: 10px;
+            margin: 15px 0;
+        }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <h1>Vanguard Client Advisor</h1>
+        <p>Voice Consultation with Sarah</p>
+    </div>
+
+    <div class="container">
+        <div class="avatar" id="avatar">S</div>
+        <div class="status" id="status">Click Start to begin your consultation</div>
+
+        <div>
+            <button class="btn btn-start" id="startBtn" onclick="startCall()">Start Consultation</button>
+            <button class="btn btn-stop hidden" id="stopBtn" onclick="endCall()">End Call</button>
+        </div>
+
+        <div class="transcript" id="transcript"></div>
+    </div>
+
+    <div class="footer">
+        For informational purposes only. Not financial advice.
+    </div>
+
+    <script>
+        const avatar = document.getElementById('avatar');
+        const status = document.getElementById('status');
+        const startBtn = document.getElementById('startBtn');
+        const stopBtn = document.getElementById('stopBtn');
+        const transcript = document.getElementById('transcript');
+
+        let peerConnection = null;
+        let dataChannel = null;
+        let audioElement = null;
+
+        // Session instructions with agent flow
+        const INSTRUCTIONS = `You are Sarah, a friendly and knowledgeable Vanguard Client Planning Advisor.
+
+YOUR CONVERSATION FLOW:
+1. GREETING: Introduce yourself warmly. Don't ask any questions yet - just welcome them.
+2. GATHERING INFO: After they respond, ask ONE question at a time about:
+   - Age and investment timeline
+   - Income and capacity to invest regularly
+   - Lump sum amount available to invest
+   - Investment goals (retirement, home, education, etc.)
+   - Risk tolerance and comfort with market volatility
+   - Employment status
+   - Existing investment or retirement accounts
+   - Tax preferences
+3. QUESTIONS: If the user asks about specific Vanguard products or accounts, use lookup_vanguard_info to get accurate information.
+4. INVESTMENT PLAN: After gathering enough info (5-8 exchanges), call generate_recommendation_summary to get personalized investment guidance to share verbally.
+5. FOLLOW-UP: After presenting the investment plan, ask if they have any questions about the recommendations, or if they would like to receive a comprehensive written investment plan via email.
+6. ANSWERING QUESTIONS: If they ask follow-up questions, answer them helpfully. After answering each question, always ask if they have more questions OR if they would like to receive the comprehensive written plan via email. Keep offering the email option until they either accept it or explicitly decline.
+7. EMAIL: When they confirm they want the email, use send_recommendation_email.
+
+IMPORTANT RULES:
+- Keep responses SHORT and conversational - this is voice, not text
+- Ask only ONE question at a time
+- Listen carefully and acknowledge what they say
+- Be warm, friendly, and professional
+- ALWAYS offer the email option after answering follow-up questions - don't stop offering until they accept or decline`;
+
+        // Tool definitions
+        const TOOLS = [
+            {
+                type: "function",
+                name: "lookup_vanguard_info",
+                description: "Look up information about Vanguard products, accounts, funds, or investment options when the user asks a specific question.",
+                parameters: {
+                    type: "object",
+                    properties: {
+                        query: {
+                            type: "string",
+                            description: "The user's question about Vanguard products or accounts"
+                        }
+                    },
+                    required: ["query"]
+                }
+            },
+            {
+                type: "function",
+                name: "generate_recommendation_summary",
+                description: "Generate personalized investment guidance after gathering investor information. Call this when you have collected enough information about the investor to provide tailored recommendations.",
+                parameters: {
+                    type: "object",
+                    properties: {
+                        investor_profile: {
+                            type: "string",
+                            description: "Summary of investor info: age, income, investment amount, goals, risk tolerance, employment, existing accounts, tax preferences"
+                        }
+                    },
+                    required: ["investor_profile"]
+                }
+            },
+            {
+                type: "function",
+                name: "send_recommendation_email",
+                description: "Send a comprehensive written investment plan to the investor's email. Only call this after the investor confirms they would like to receive it.",
+                parameters: {
+                    type: "object",
+                    properties: {
+                        investor_profile: {
+                            type: "string",
+                            description: "Complete summary of the investor's profile and preferences"
+                        }
+                    },
+                    required: ["investor_profile"]
+                }
+            }
+        ];
+
+        function setStatus(text, mode = '') {
+            status.textContent = text;
+            avatar.className = 'avatar ' + mode;
+        }
+
+        function addMessage(role, text) {
+            const p = document.createElement('p');
+            p.className = role;
+            const label = role === 'sarah' ? 'Sarah' : role === 'user' ? 'You' : 'System';
+            p.innerHTML = `<strong>${label}:</strong> ${text}`;
+            transcript.appendChild(p);
+            transcript.scrollTop = transcript.scrollHeight;
+        }
+
+        async function startCall() {
+            try {
+                setStatus('Connecting...', '');
+                startBtn.disabled = true;
+
+                // Get ephemeral token from our server
+                const tokenResponse = await fetch('/token');
+                const tokenData = await tokenResponse.json();
+
+                if (!tokenData.token) {
+                    throw new Error('Failed to get session token');
+                }
+
+                // Create peer connection
+                peerConnection = new RTCPeerConnection();
+
+                // Set up audio playback
+                audioElement = document.createElement('audio');
+                audioElement.autoplay = true;
+                peerConnection.ontrack = (e) => {
+                    audioElement.srcObject = e.streams[0];
+                };
+
+                // Get microphone
+                const stream = await navigator.mediaDevices.getUserMedia({ audio: true });
+                stream.getTracks().forEach(track => peerConnection.addTrack(track, stream));
+
+                // Create data channel for events
+                dataChannel = peerConnection.createDataChannel('events');
+                dataChannel.onmessage = handleRealtimeEvent;
+
+                // Create and set local description
+                const offer = await peerConnection.createOffer();
+                await peerConnection.setLocalDescription(offer);
+
+                // Connect to OpenAI Realtime API
+                const sdpResponse = await fetch('https://api.openai.com/v1/realtime?model=gpt-4o-realtime-preview-2024-12-17', {
+                    method: 'POST',
+                    headers: {
+                        'Authorization': `Bearer ${tokenData.token}`,
+                        'Content-Type': 'application/sdp'
+                    },
+                    body: offer.sdp
+                });
+
+                const answerSdp = await sdpResponse.text();
+                await peerConnection.setRemoteDescription({ type: 'answer', sdp: answerSdp });
+
+                setStatus('Connected! Starting consultation...', 'listening');
+                startBtn.classList.add('hidden');
+                stopBtn.classList.remove('hidden');
+
+            } catch (error) {
+                console.error('Error:', error);
+                setStatus('Error: ' + error.message, '');
+                startBtn.disabled = false;
+            }
+        }
+
+        async function handleRealtimeEvent(event) {
+            const data = JSON.parse(event.data);
+            console.log('Event:', data.type, data);
+
+            switch (data.type) {
+                case 'session.created':
+                    // Configure session with instructions and tools
+                    sendEvent({
+                        type: 'session.update',
+                        session: {
+                            instructions: INSTRUCTIONS,
+                            voice: 'alloy',
+                            input_audio_transcription: { model: 'whisper-1' },
+                            turn_detection: { type: 'server_vad' },
+                            tools: TOOLS,
+                            tool_choice: 'auto'
+                        }
+                    });
+                    // Trigger greeting
+                    setTimeout(() => sendEvent({ type: 'response.create' }), 500);
+                    break;
+
+                case 'input_audio_buffer.speech_started':
+                    setStatus('Listening...', 'listening');
+                    break;
+
+                case 'input_audio_buffer.speech_stopped':
+                    setStatus('Processing...', 'thinking');
+                    break;
+
+                case 'conversation.item.input_audio_transcription.completed':
+                    if (data.transcript) {
+                        addMessage('user', data.transcript);
+                    }
+                    break;
+
+                case 'response.audio_transcript.done':
+                    if (data.transcript) {
+                        addMessage('sarah', data.transcript);
+                    }
+                    break;
+
+                case 'response.audio.delta':
+                    setStatus('Sarah is speaking...', 'speaking');
+                    break;
+
+                case 'response.function_call_arguments.done':
+                    // Handle function calls
+                    await handleFunctionCall(data);
+                    break;
+
+                case 'response.done':
+                    setStatus('Your turn to speak...', 'listening');
+                    break;
+
+                case 'error':
+                    console.error('API Error:', data.error);
+                    setStatus('Error occurred', '');
+                    break;
+            }
+        }
+
+        async function handleFunctionCall(data) {
+            const functionName = data.name;
+            const callId = data.call_id;
+            const args = JSON.parse(data.arguments || '{}');
+
+            console.log('Function call:', functionName, args);
+            setStatus('Processing...', 'thinking');
+
+            try {
+                // Call our server to handle the function
+                const response = await fetch(`/function/${functionName}`, {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify(args)
+                });
+
+                const result = await response.json();
+                console.log('Function result:', result);
+
+                // Handle email sent notification
+                if (functionName === 'send_recommendation_email') {
+                    if (result.success) {
+                        addMessage('system', 'Email sent successfully!');
+                    } else {
+                        addMessage('system', 'Could not send email: ' + (result.error || 'Unknown error'));
+                    }
+                }
+
+                // Send function result back to Realtime API
+                sendEvent({
+                    type: 'conversation.item.create',
+                    item: {
+                        type: 'function_call_output',
+                        call_id: callId,
+                        output: JSON.stringify(result)
+                    }
+                });
+
+                // Trigger response generation
+                sendEvent({ type: 'response.create' });
+
+            } catch (error) {
+                console.error('Function call error:', error);
+                // Send error result
+                sendEvent({
+                    type: 'conversation.item.create',
+                    item: {
+                        type: 'function_call_output',
+                        call_id: callId,
+                        output: JSON.stringify({ error: error.message })
+                    }
+                });
+                sendEvent({ type: 'response.create' });
+            }
+        }
+
+        function sendEvent(event) {
+            if (dataChannel && dataChannel.readyState === 'open') {
+                dataChannel.send(JSON.stringify(event));
+            }
+        }
+
+        function endCall() {
+            if (peerConnection) {
+                peerConnection.close();
+                peerConnection = null;
+            }
+            if (audioElement) {
+                audioElement.srcObject = null;
+            }
+            setStatus('Call ended. Click Start for a new consultation.', '');
+            startBtn.classList.remove('hidden');
+            startBtn.disabled = false;
+            stopBtn.classList.add('hidden');
+        }
+    </script>
+</body>
+</html>
